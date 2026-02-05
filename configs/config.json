@@ -1,0 +1,397 @@
+{
+  "publishers": {
+    "flagship": {
+      "name": "旗標",
+      "code": "flagship",
+      "file_format": "html_xls",
+      "encoding": "Big5",
+      "requires_word": true,
+      "requires_excel": true,
+      "fields": {
+        "書名": "book_title",
+        "作者": "author",
+        "ISBN": "isbn",
+        "定價": "price",
+        "出版日期": "publish_date",
+        "頁數": "pages",
+        "裝訂": "binding",
+        "尺寸": "size",
+        "色彩": "color",
+        "附件": "attachment",
+        "書號": "book_number",
+        "原文書名": "original_title",
+        "CIP碼": "cip",
+        "配發等級": "distribution_level",
+        "書長": "length",
+        "書寬": "width",
+        "書厚": "thickness",
+        "書重": "weight",
+        "類別": "category",
+        "供應廠商": "supplier"
+      },
+      "description": "HTML 格式的 .xls 和 .doc 檔案，使用 Big5 編碼"
+    },
+    "yoyo": {
+      "name": "悅知",
+      "code": "yoyo",
+      "file_format": "word",
+      "encoding": "UTF-8",
+      "requires_excel": false,
+      "fields": {
+        "書名": "book_title",
+        "作者": "author",
+        "ISBN": "isbn",
+        "定價": "price",
+        "出版日期": "publish_date",
+        "頁數": "pages",
+        "裝訂": "binding"
+      },
+      "description": "Word 格式，使用 UTF-8 編碼"
+    },
+    "seasons": {
+      "name": "四季",
+      "code": "seasons",
+      "file_format": "word",
+      "encoding": "UTF-8",
+      "requires_excel": false,
+      "fields": {
+        "書名": "book_title",
+        "作者": "author",
+        "ISBN": "isbn",
+        "定價": "price",
+        "出版日期": "publish_date",
+        "頁數": "pages"
+      },
+      "description": "Word 格式，使用 UTF-8 編碼"
+    },
+    "spring": {
+      "name": "春天",
+      "code": "spring",
+      "file_format": "word",
+      "encoding": "UTF-8",
+      "requires_excel": false,
+      "fields": {
+        "書名": "book_title",
+        "作者": "author",
+        "ISBN": "isbn",
+        "定價": "price",
+        "出版日期": "publish_date",
+        "頁數": "pages"
+      },
+      "description": "Word 格式，使用 UTF-8 編碼"
+    },
+    "qianyu": {
+      "name": "千魚",
+      "code": "qianyu",
+      "file_format": "word",
+      "encoding": "UTF-8",
+      "requires_excel": false,
+      "requires_word": true,
+      "fields": {
+        "千魚書號": "book_number",
+        "原文書名": "book_title",
+        "開數": "size",
+        "尺寸": "dimensions",
+        "淨重": "weight",
+        "材質": "material",
+        "適讀年齡": "age_range",
+        "商品屬性": "product_type",
+        "ISBN": "isbn",
+        "裝訂": "binding",
+        "頁數": "pages",
+        "出版日期": "publish_date",
+        "內容簡介": "description",
+        "作者簡介": "author"
+      },
+      "description": "Word 格式（.docx 表格），使用 UTF-8 編碼"
+    },
+    "spotlight": {
+      "name": "聚光",
+      "code": "spotlight",
+      "file_format": "word",
+      "encoding": "UTF-8",
+      "requires_excel": false,
+      "fields": {
+        "書名": "book_title",
+        "作者": "author",
+        "ISBN": "isbn",
+        "定價": "price",
+        "出版日期": "publish_date",
+        "頁數": "pages"
+      },
+      "description": "Word 格式，使用 UTF-8 編碼"
+    },
+    "crown": {
+      "name": "皇冠",
+      "code": "crown",
+      "file_format": "word",
+      "encoding": "UTF-8",
+      "requires_excel": false,
+      "fields": {
+        "書名": "book_title",
+        "作者": "author",
+        "ISBN": "isbn",
+        "定價": "price",
+        "出版日期": "publish_date",
+        "頁數": "pages"
+      },
+      "description": "Word 格式，使用 UTF-8 編碼"
+    },
+    "kohten": {
+      "name": "光田",
+      "code": "kohten",
+      "file_format": "word",
+      "encoding": "UTF-8",
+      "requires_excel": false,
+      "fields": {
+        "書名": "book_title",
+        "作者": "author",
+        "ISBN": "isbn",
+        "定價": "price",
+        "出版日期": "publish_date",
+        "頁數": "pages"
+      },
+      "description": "Word 格式，使用 UTF-8 編碼"
+    },
+    "sharp_point": {
+      "name": "尖端",
+      "code": "sharp_point",
+      "file_format": "word",
+      "encoding": "UTF-8",
+      "requires_excel": false,
+      "fields": {
+        "書名": "book_title",
+        "作者": "author",
+        "ISBN": "isbn",
+        "定價": "price",
+        "出版日期": "publish_date",
+        "頁數": "pages"
+      },
+      "description": "Word 格式，使用 UTF-8 編碼"
+    }
+  },
+  "channels": {
+    "kingstone": {
+      "name": "金石堂",
+      "code": "kingstone",
+      "template_path": "templates/金石堂新品批次提報格式.xlsx",
+      "sheet_name": "NewProductForBook",
+      "header_row": 3,
+      "required_fields": [
+        "書名／品名",
+        "商品條碼(EAN)",
+        "出版／製造者代號",
+        "供應商代號",
+        "商品語言",
+        "限制級否",
+        "出版／製造日期",
+        "頁數",
+        "裝訂",
+        "最小單位內含數量",
+        "商品簡介",
+        "定價",
+        "幣別",
+        "售價(計價基準)/TWD",
+        "系列名稱",
+        "作者一",
+        "報價聯絡人",
+        "電話",
+        "報價折扣",
+        "上市日期",
+        "退貨類型",
+        "退貨截止日",
+        "文學區分"
+      ],
+      "field_mapping": {
+        "book_title": "*書名／品名",
+        "title": "*書名／品名",
+        "author": "*作者一",
+        "publisher": "*出版／製造者代號",
+        "isbn": "*商品條碼(EAN)",
+        "price": "*定價",
+        "sell_price": "*售價(計價基準)/TWD",
+        "publish_date": "*出版／製造日期\n(yyyy/mm/dd)",
+        "pages": "*頁數",
+        "binding": "*裝訂",
+        "color": "內頁色彩",
+        "weight": "產品重量\n(G)",
+        "attachment": "附件",
+        "cip": "*圖書分類號(CIP)\n(建議填寫)\n(未填則不檢核)",
+        "original_title": "原文書名",
+        "category": "廠商建議分類\n(限13個中文字)",
+        "supplier": "供應商名稱",
+        "length": "商品尺寸-L\n(CM)",
+        "width": "商品尺寸-W\n(CM)",
+        "thickness": "商品尺寸-H\n(CM)",
+        "size": "開數",
+        "description": "*商品簡介\n(限10,000個中文字)"
+      },
+      "default_values": {
+        "*商品語言": "1:中文繁體",
+        "出版地": "0:台灣",
+        "*限制級否": "N:普通級",
+        "*供應商代號": "1234",
+        "*幣別": "TWD新台幣",
+        "*最小單位內含數量\n(ex:3本/1套，請填\"3\")": 1,
+        "*退貨類型": "1:一般可退",
+        "版別": "1:初版"
+      },
+      "code_mapping": {
+        "binding": {
+          "平裝": "B:平裝",
+          "精裝": "H:精裝",
+          "活頁裝": "L:活頁裝"
+        },
+        "size": {
+          "18K": "1:18開",
+          "25K": "2:25開",
+          "16K": "3:16開"
+        },
+        "color": {
+          "全彩": "C:全彩印刷",
+          "黑白": "M:黑白印刷",
+          "套色": "B:套色印刷"
+        },
+        "attachment": {
+          "無": "N:無",
+          "贈品": "F:贈品",
+          "配件": "A:配件"
+        }
+      },
+      "description": "金石堂圖書新品批次提報格式"
+    },
+    "momo1": {
+      "name": "momo1",
+      "code": "momo1",
+      "template_path": "templates/momo1報品格式.xlsx",
+      "sheet_name": "Sheet1",
+      "header_row": 1,
+      "required_fields": [
+        "書名\n(50中文字元以內，標點符號需為全形符號)",
+        "ISBN",
+        "定價\n(整數)",
+        "作者（name）\n(25中文字元以內)"
+      ],
+      "field_mapping": {
+        "title": "書名\n(50中文字元以內，標點符號需為全形符號)",
+        "book_title": "書名\n(50中文字元以內，標點符號需為全形符號)",
+        "author": "作者（name）\n(25中文字元以內)",
+        "isbn": "ISBN",
+        "price": "定價\n(整數)",
+        "publish_date": "出版日期\nYYYY/MM/DD",
+        "pages": "頁數\n(不可為0)",
+        "publisher": "出版社",
+        "binding": "裝訂",
+        "description": "內容簡介摘要\n(內容簡介的LEFT前100字)"
+      },
+      "default_values": {
+        "序號\n由10001起": "10001",
+        "是否為免稅\n(是/否)": "否"
+      },
+      "code_mapping": {},
+      "description": "momo1報品格式（✅範本已就緒）"
+    },
+    "momo2": {
+      "name": "momo2",
+      "code": "momo2",
+      "template_path": "templates/momo2報品格式.xlsx",
+      "sheet_name": "Sheet1",
+      "header_row": 1,
+      "required_fields": [
+        "ISBN(必填)"
+      ],
+      "field_mapping": {
+        "isbn": "ISBN(必填)",
+        "description": "內容簡介",
+        "author": "作者簡介"
+      },
+      "default_values": {
+        "序號(必填)": "1"
+      },
+      "code_mapping": {},
+      "description": "momo2報品格式（✅範本已就緒 - 補充說明類）"
+    },
+    "kinokuniya": {
+      "name": "紀伊國屋",
+      "code": "kinokuniya",
+      "template_path": "templates/紀伊國屋報品表格.xlsx",
+      "sheet_name": "報品",
+      "header_row": 1,
+      "required_fields": [
+        "書名",
+        "ISBN",
+        "定價",
+        "作者"
+      ],
+      "field_mapping": {
+        "book_title": "書名",
+        "author": "作者",
+        "isbn": "ISBN",
+        "price": "定價",
+        "publish_date": "出版日期",
+        "pages": "頁數"
+      },
+      "default_values": {},
+      "code_mapping": {},
+      "description": "紀伊國屋報品格式（✅範本已就緒）"
+    },
+    "kuang_nan": {
+      "name": "光南",
+      "code": "kuang_nan",
+      "template_path": "templates/光南報品格式.xlsx",
+      "sheet_name": "Sheet1",
+      "header_row": 1,
+      "required_fields": [
+        "書名",
+        "ISBN",
+        "定價",
+        "作者"
+      ],
+      "field_mapping": {
+        "book_title": "書名",
+        "author": "作者",
+        "isbn": "ISBN",
+        "price": "定價",
+        "publish_date": "出版日期",
+        "pages": "頁數"
+      },
+      "default_values": {},
+      "code_mapping": {},
+      "description": "光南報品格式（⚠️範本檔案缺失）"
+    }
+  },
+  "field_mappings": {
+    "flagship_to_kingstone": {
+      "description": "旗標科技 → 金石堂",
+      "publisher": "flagship",
+      "channel": "kingstone",
+      "custom_rules": {
+        "isbn_to_ean": {
+          "source": "isbn",
+          "target": "*商品條碼(EAN)",
+          "transform": "remove_hyphens"
+        },
+        "isbn_preserved": {
+          "source": "isbn",
+          "target": "ISBN",
+          "transform": "none"
+        },
+        "price_copy": {
+          "source": "price",
+          "target": "*售價(計價基準)/TWD",
+          "transform": "same_as_price"
+        },
+        "publish_date_to_market_date": {
+          "source": "publish_date",
+          "target": "*上市日期\n(yyyy/mm/dd)",
+          "transform": "same_as_publish_date"
+        },
+        "category_to_literature": {
+          "source": "category",
+          "target": "*文學區分",
+          "transform": "determine_literature_type"
+        }
+      }
+    }
+  }
+}

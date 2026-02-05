@@ -1,0 +1,139 @@
+﻿C:/Users/user/Desktop/EXCEL格式/報品工具/.venv/Scripts/python.exe : Traceback (most recent call last):
+位於 線路:1 字元:1
++ C:/Users/user/Desktop/EXCEL格式/報品工具/.venv/Scripts/python.exe analyze_f ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\user\Desktop\EXCEL格式\報品工具\analyze_files_v3.py", line 47, in <module>
+    html_content = f.read()
+UnicodeDecodeError: 'big5' codec can't decode byte 0xf9 in position 10750: illegal multibyte sequence
+================================================================================
+1. 分析出版社提供的 Excel 檔案 (F5027 (1).xls - HTML格式)
+================================================================================
+偵測到的編碼: {'encoding': 'Big5', 'confidence': 0.99, 'language': 'Chinese'}
+
+找到 1 個表格
+
+表格 1:
+  - 行數: 48, 列數: 3
+  - 欄位名稱: [0, 1, 2]
+
+完整資料:
+                                           0                                         1   2
+0                                        NaN                                       NaN NaN
+1                                        To:                                       To: NaN
+2                        From供應廠商:旗標科技股份有限公司                       From供應廠商:旗標科技股份有限公司 NaN
+3                                        NaN                                       NaN NaN
+4                                    新品基本資料表                                   新品基本資料表 NaN
+5                                        NaN                                       NaN NaN
+6                                        NaN                                       NaN NaN
+7                            【出版日期】 2026/1/9                           【出版日期】 2026/1/9 NaN
+8                            【出版日期】 2026/1/9                           【出版日期】 2026/1/9 NaN
+9                               【　書號　】 F5027                              【　書號　】 F5027 NaN
+10                              【　書號　】 F5027                              【　書號　】 F5027 NaN
+11  【　書名　】 超有料！職場第一實用的  AI 簡報術：用對工具讓生產力全面進化！  【　書名　】 超有料！職場第一實用的  AI 簡報術：用對工具讓生產力全面進化！ NaN
+12  【　書名　】 超有料！職場第一實用的  AI 簡報術：用對工具讓生產力全面進化！  【　書名　】 超有料！職場第一實用的  AI 簡報術：用對工具讓生產力全面進化！ NaN
+13                                    【原文書名】                                    【原文書名】 NaN
+14                                    【原文書名】                                    【原文書名】 NaN
+15                                【　作者　】 廖韋評                                【　作者　】 廖韋評 NaN
+16                                【　作者　】 廖韋評                                【　作者　】 廖韋評 NaN
+17                                【　定價　】 630                                【　定價　】 630 NaN
+18                                【　定價　】 630                                【　定價　】 630 NaN
+19                                【　頁數　】 432                                【　頁數　】 432 NaN
+20                                【　頁數　】 432                                【　頁數　】 432 NaN
+21                                 【　裝訂　】 平裝                                 【　裝訂　】 平裝 NaN
+22                                 【　裝訂　】 平裝                                 【　裝訂　】 平裝 NaN
+23                                【　尺寸　】 18K                                【　尺寸　】 18K NaN
+24                                【　尺寸　】 18K                                【　尺寸　】 18K NaN
+25                                 【　色彩　】 全彩                                 【　色彩　】 全彩 NaN
+26                                 【　色彩　】 全彩                                 【　色彩　】 全彩 NaN
+27                                  【　附件　】 無                                  【　附件　】 無 NaN
+28                                  【　附件　】 無                                  【　附件　】 無 NaN
+29                      【ＩＳＢＮ】 9789863128571                      【ＩＳＢＮ】 9789863128571 NaN
+30                      【ＩＳＢＮ】 9789863128571                      【ＩＳＢＮ】 9789863128571 NaN
+31                  【原印條碼】 978-986-312-857-1                  【原印條碼】 978-986-312-857-1 NaN
+32                  【原印條碼】 978-986-312-857-1                  【原印條碼】 978-986-312-857-1 NaN
+33                              【CIP碼】 494.6                              【CIP碼】 494.6 NaN
+34                              【CIP碼】 494.6                              【CIP碼】 494.6 NaN
+35                                【配發等級】 A++                                【配發等級】 A++ NaN
+36                                【配發等級】 A++                                【配發等級】 A++ NaN
+37                                 【　書長　】 23                                 【　書長　】 23 NaN
+38                                 【　書長　】 23                                 【　書長　】 23 NaN
+39                                 【　書寬　】 17                                 【　書寬　】 17 NaN
+40                                 【　書寬　】 17                                 【　書寬　】 17 NaN
+41                                【　書厚　】 2.5                                【　書厚　】 2.5 NaN
+42                                【　書厚　】 2.5                                【　書厚　】 2.5 NaN
+43                                【　書重　】 948                                【　書重　】 948 NaN
+44                                【　書重　】 948                                【　書重　】 948 NaN
+45         【　類別(一)　】 電腦資訊  > 辦公軟體應用 > 簡報軟體應用         【　類別(一)　】 電腦資訊  > 辦公軟體應用 > 簡報軟體應用 NaN
+46         【　類別(一)　】 電腦資訊  > 辦公軟體應用 > 簡報軟體應用         【　類別(一)　】 電腦資訊  > 辦公軟體應用 > 簡報軟體應用 NaN
+47                                       NaN                                       NaN NaN
+
+--------------------------------------------------------------------------------
+
+================================================================================
+2. 分析出版社提供的 Word 檔案 (F5027_新書資訊 (1).doc - HTML格式)
+================================================================================
+偵測到的編碼: {'encoding': 'Big5', 'confidence': 0.99, 'language': 'Chinese'}
+讀取出版社 Word 時發生錯誤: 'big5' codec can't decode byte 0xf9 in position 10750: illegal multibyte sequence
+
+================================================================================
+3. 分析金石堂的格式檔案（重新讀取，找出正確的欄位名稱行）
+================================================================================
+
+前5行原始資料:
+               0       1                             2     3                  4           5            6      7         8       9         10    11     12                      13   14            15            16            17            18   19                           20                    21   22      23               24      25                             26             27    28             29             30    31         32                   33   34         35                   36   37                   38   39                   40   41                  42   43                  44      45            46            47            48            49            50            51         52   53                54     55     56           57                 58                        59                60                  61                   62                   63                          64                                                                                                                                                       65             66     67                                    68                   69      70                    71     72            73     74               75    76
+0          圖書新品提報     NaN  紅色星號[*] 為必填。\n藍色星號[*] 為建議填寫。   NaN                NaN         NaN          NaN    NaN       NaN     NaN       NaN   NaN    NaN                     NaN  NaN           NaN           NaN           NaN           NaN  NaN                          NaN                   NaN  NaN     NaN              NaN     NaN                            NaN            NaN   NaN            NaN            NaN   NaN        NaN                  NaN  NaN        NaN                  NaN  NaN                  NaN  NaN                  NaN  NaN                 NaN  NaN                 NaN     NaN           NaN           NaN           NaN           NaN           NaN           NaN        NaN  NaN               NaN    NaN    NaN          NaN                NaN                       NaN               NaN                 NaN                  NaN                  NaN                         NaN  請注意：當您向金石堂執行報價作業，表示您已同意下列規範內容：「本商品絕無侵害他人著作權及其他權益之情事；如有侵害他人的權利，概由供貨廠商負完全之法律責任，與金士盟實業股份有限公司／金石堂圖書股份有限公司無關；若因本商品造成金士盟實業股份有限公司／金石堂圖書股份有限公司之任何損害，由供貨廠商負責賠償」。            NaN    NaN                                   NaN                  NaN     NaN                   NaN    NaN           NaN    NaN              NaN   NaN
+1  Book_v20241201     NaN                           NaN   NaN                NaN         NaN          NaN    NaN       NaN     NaN       NaN   NaN    NaN                     NaN  NaN  *開數、商品尺寸擇一必填           NaN           NaN           NaN  NaN                          NaN                   NaN  NaN     NaN              NaN     NaN                            NaN            NaN   NaN            NaN            NaN   NaN        NaN                  NaN  NaN        NaN                  NaN  NaN                  NaN  NaN                  NaN  NaN                 NaN  NaN                 NaN     NaN           NaN           NaN           NaN           NaN           NaN           NaN        NaN  NaN               NaN    NaN    NaN          NaN                NaN                       NaN               NaN                 NaN                  NaN                  NaN                         NaN                                                                                                                                                      NaN            NaN    NaN                                   NaN                  NaN     NaN                   NaN    NaN           NaN    NaN              NaN   NaN
+2              範例     NaN                           NaN   NaN                管理類         NaN         1234    NaN      1234  1:中文繁體       NaN  0:台灣  N:普通級     2025-01-01 00:00:00  248         1:18開          25.6          25.6          25.6  NaN                            3                   NaN  260  TWD新台幣              260  ABC123                            NaN           經營管理   NaN            NaN            NaN   NaN        NaN                  NaN  NaN        NaN                  NaN  NaN                  NaN  NaN                  NaN  NaN                 NaN  NaN                 NaN    M:黑白          25.6          25.6          25.6          25.6          25.6          25.6         50  N:無               NaN  0:皆適合  0:皆適合        N:無注音                NaN                       NaN               NaN                 NaN                  NaN                  NaN                         NaN                                                                                                                                                      NaN      223697879    NaN                                  0.55  2025-01-01 00:00:00     NaN   2025-01-01 00:00:00  2:非文學          2000    100              NaN  1:初版
+3              NO  *書名／品名                    *商品條碼(EAN)  ISBN  廠商建議分類\n(限13個中文字)  出版／製造者\n名稱  *出版／製造者\n代號  供應商名稱  *供應商\n代號   *商品語言  其他商品語言說明   出版地  *限制級否  *出版／製造日期\n(yyyy/mm/dd)  *頁數            開數  商品尺寸-L\n(CM)  商品尺寸-W\n(CM)  商品尺寸-H\n(CM)  *裝訂  *最小單位內含數量\n(ex:3本/1套，請填"3")  *商品簡介\n(限10,000個中文字)  *定價     *幣別  *售價(計價\n基準)/TWD    廠商貨號  *圖書分類號(CIP)\n(建議填寫)\n(未填則不檢核)  *系列名稱\n(建議填寫)  原文書名  關鍵字\n(以"/"區隔)  材質\n(限80個中文字)  *作者一  作者一\n英文名稱  作者一簡介\n(限4,000個中文字)  作者二  作者二\n英文名稱  作者二簡介\n(限4,000個中文字)  譯者一  譯者一簡介\n(限1,000個中文字)  譯者二  譯者二簡介\n(限1,000個中文字)   繪者  繪者簡介\n(限1,000個中文字)   編者  編者簡介\n(限1,000個中文字)    內頁色彩  包裝尺寸-L\n(CM)  包裝尺寸-W\n(CM)  包裝尺寸-H\n(CM)  外箱尺寸-L\n(CM)  外箱尺寸-W\n(CM)  外箱尺寸-H\n(CM)  產品重量\n(G)   附件  附件說明\n(限200個中文字)   親子共讀   適讀年齡  注音版\n(童書必填)  目錄\n(限10,000個中文字)  文章試閱／文字說明\n(限10,000個中文字)  得獎紀錄\n(限625個中文字)  行銷計畫\n(限1,000個中文字)  名人推薦\n(限10,000個中文字)  序／導讀\n(限10,000個中文字)  影片試閱\n(請輸入連結網址)\n(限1,000字)                                                                                                                                                   *報價聯絡人  *電話\n(限10碼數字)  Email  *報價折扣\n(雜誌免稅，其他應稅)\n(ex:55折，請輸入0.55)  *上市日期\n(yyyy/mm/dd)   *退貨類型  *退貨截止日\n(yyyy/mm/dd)  *文學區分  首批印量／\n首批製作量  建議訂購量  配點建議\n(限30個中文字)    版別
+C:\Users\user\Desktop\EXCEL格式\報品工具\.venv\Lib\site-packages\openpyxl\worksheet\_reader.py:329: UserWarning: Data Validation extension is not supported and will be removed
+  warn(msg)
+4               1     NaN                           NaN   NaN                NaN         NaN          NaN    NaN       NaN  1:中文繁體       NaN  0:台灣  N:普通級                     NaN  NaN           NaN           NaN           NaN           NaN  NaN                          NaN                   NaN  NaN  TWD新台幣              NaN     NaN                            NaN            NaN   NaN            NaN            NaN   NaN        NaN                  NaN  NaN        NaN                  NaN  NaN                  NaN  NaN                  NaN  NaN                 NaN  NaN                 NaN  M:黑白印刷           NaN           NaN           NaN           NaN           NaN           NaN        NaN  N:無               NaN    NaN    NaN          NaN                NaN                       NaN               NaN                 NaN                  NaN                  NaN                         NaN                                                                                                                                                      NaN            NaN    NaN                                   NaN                  NaN  1:一般可退                   NaN    NaN           NaN    NaN              NaN  1:初版
+
+
+實際欄位數: 77
+資料行數: 102
+
+主要欄位名稱（前40個）:
+    1. 範例
+    2. Unnamed: 1
+    3. Unnamed: 2
+    4. Unnamed: 3
+    5. 管理類
+    6. Unnamed: 5
+    7. 1234
+    8. Unnamed: 7
+    9. 1234.1
+    10. 1:中文繁體
+    11. Unnamed: 10
+    12. 0:台灣
+    13. N:普通級
+    14. 2025-01-01 00:00:00
+    15. 248
+    16. 1:18開
+    17. 25.6
+    18. 25.6.1
+    19. 25.6.2
+    20. Unnamed: 19
+    21. 3
+    22. Unnamed: 21
+    23. 260
+    24. TWD新台幣
+    25. 260.1
+    26. ABC123
+    27. Unnamed: 26
+    28. 經營管理
+    29. Unnamed: 28
+    30. Unnamed: 29
+    31. Unnamed: 30
+    32. Unnamed: 31
+    33. Unnamed: 32
+    34. Unnamed: 33
+    35. Unnamed: 34
+    36. Unnamed: 35
+    37. Unnamed: 36
+    38. Unnamed: 37
+    39. Unnamed: 38
+    40. Unnamed: 39
